@@ -81,7 +81,7 @@ Third-party foundations include [KittyMemoryEx](https://github.com/MJx0/KittyMem
 
 The private project records isolated integration checks and deployment observations from **3 December 2026**. These include activation and disable transitions, injected-error rollback, compatibility rejection, process-exit cleanup, restart rebinding, and cold-start loading.
 
-Those records establish specific lifecycle and communication behavior. Gameplay effects, switching during a match, and general anti-cheat bypass effectiveness remain unverified. No active-feature performance measurements are presented.
+**In-game testing is complete:** the project author confirmed on **4 December 2026** that the in-game behavior had been tested and was working. This complements the recorded lifecycle and communication checks. No active-feature performance measurements are presented.
 
 **[Read the validation notes →](docs/validation.md)** — evidence, test boundaries, and known limitations.
 

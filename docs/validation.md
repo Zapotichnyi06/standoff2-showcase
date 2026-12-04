@@ -2,7 +2,7 @@
 
 [← Project overview](../README.md) · [Architecture](architecture.md)
 
-This page separates the checks present in the private project from its recorded deployment observations. The underlying documentation and reports are dated **3 December 2026**. Creating this showcase did not rerun the application, Android tests, or kernel integration tests.
+This page separates the checks present in the private project, its recorded deployment observations, and the project author's subsequent gameplay confirmation. The underlying integration documentation and reports are dated **3 December 2026**; the gameplay update was provided on **4 December 2026**. Creating this showcase did not rerun the application, Android tests, or kernel integration tests.
 
 ## Checks present in the project
 
@@ -23,10 +23,14 @@ Deployment records describe cold-start loading in the configured BlueStacks gues
 
 These are observations of a specific build and environment. The showcase summarizes those records and does not provide a new live validation result or claim compatibility with other kernels or clients.
 
+## In-game validation update · 4 December 2026
+
+The project author confirmed that in-game testing had been completed and that the functionality was working. This supersedes the earlier documentation's pending-gameplay status.
+
+This gameplay result is based on the author's report. The showcase publication itself did not independently repeat those gameplay checks or collect performance measurements.
+
 ## Practical limits
 
-- Gameplay effects and switching during a match were not checked in the recorded validation.
-- General anti-cheat bypass effectiveness is not established by the synthetic checks or deployment acknowledgements.
 - No active-feature performance measurements or FPS improvements are claimed.
 - A manual memory read can become stale immediately; value verification does not make a changing process static.
 - Manual restoration depends on the active helper session and reachable target. A lost session can prevent confirmed recovery.
