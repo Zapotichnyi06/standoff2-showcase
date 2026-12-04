@@ -2,7 +2,7 @@
 
 [← Project overview](../README.md) · [Architecture](architecture.md)
 
-This page separates the checks present in the private project, its recorded deployment observations, and the project author's subsequent gameplay confirmation. The underlying integration documentation and reports are dated **3 December 2026**; the gameplay update was provided on **4 December 2026**. Creating this showcase did not rerun the application, Android tests, or kernel integration tests.
+The project was developed over **27 hours of continuous work**. This page separates the checks present in the private project, its recorded deployment observations, and the project author's gameplay confirmation. Creating this showcase did not rerun the application, Android tests, or kernel integration tests.
 
 ## Checks present in the project
 
@@ -23,7 +23,7 @@ Deployment records describe cold-start loading in the configured BlueStacks gues
 
 These are observations of a specific build and environment. The showcase summarizes those records and does not provide a new live validation result or claim compatibility with other kernels or clients.
 
-## In-game validation update · 4 December 2026
+## In-game validation
 
 The project author confirmed that in-game testing had been completed and that the functionality was working. This supersedes the earlier documentation's pending-gameplay status.
 

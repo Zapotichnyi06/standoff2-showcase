@@ -11,6 +11,8 @@
 
 I work on reverse engineering the Standoff 2 Android client, including research into its anti-cheat mechanisms. To support this work, I built **Device Bridge**: a native macOS controller connected to an Android ARM64 helper and a Linux kernel provider.
 
+**Development effort: 27 hours of continuous work.**
+
 The project combines desktop development, cross-process communication, memory inspection, controlled changes, and recovery. A central engineering challenge is keeping the interface honest when commands cross several processes and a connection can fail at any point.
 
 This repository presents the architecture and engineering work. The implementation and deployment artifacts remain private.
@@ -79,9 +81,9 @@ Third-party foundations include [KittyMemoryEx](https://github.com/MJx0/KittyMem
 
 ## Validation and current scope
 
-The private project records isolated integration checks and deployment observations from **3 December 2026**. These include activation and disable transitions, injected-error rollback, compatibility rejection, process-exit cleanup, restart rebinding, and cold-start loading.
+The private project records isolated integration checks and deployment observations. These include activation and disable transitions, injected-error rollback, compatibility rejection, process-exit cleanup, restart rebinding, and cold-start loading.
 
-**In-game testing is complete:** the project author confirmed on **4 December 2026** that the in-game behavior had been tested and was working. This complements the recorded lifecycle and communication checks. No active-feature performance measurements are presented.
+**In-game testing is complete:** the project author confirmed that the in-game behavior had been tested and was working. This complements the recorded lifecycle and communication checks. No active-feature performance measurements are presented.
 
 **[Read the validation notes →](docs/validation.md)** — evidence, test boundaries, and known limitations.
 

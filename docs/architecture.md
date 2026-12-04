@@ -4,7 +4,7 @@
 
 Device Bridge connects a native macOS application to an Android guest. Its design separates presentation, transport, userspace inspection, and kernel-side operations so that each layer can report what it actually knows about a request.
 
-This case study describes the current app and linked provider documented on 3 December 2026. Earlier standalone kernel-module builds are historical variants.
+The architecture described here was developed over **27 hours of continuous work** and covers the current macOS app and linked provider. Earlier standalone kernel-module builds are historical variants.
 
 ## Component responsibilities
 
